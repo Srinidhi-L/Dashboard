@@ -1,11 +1,20 @@
+<div class="card">
+  <h3 class="title"> Recent Transactions</h3>
 
+  <div class="transaction" *ngFor="let tx of transactions">
+    
+    <div class="info">
+      <div class="amount">{{ tx.amount }}</div>
+      <div class="address">To: {{ tx.address }}</div>
+    </div>
+    <div class="status" [ngClass]="tx.status">
+      <ng-container [ngSwitch]="tx.status">
+        <span *ngSwitchCase="'success'">✅</span>
+        <span *ngSwitchCase="'pending'">⏳</span>
+        <span *ngSwitchCase="'failed'">❌</span>
+      </ng-container>
+    </div>
+  </div>
 
-<div class="wallet-card">
-  <h4>Transactions</h4>
-  <div class="wallet-link">
-    <span class="arrow">›</span> Manage Approvals
-  </div>
-  <div class="wallet-link">
-    <span class="arrow">›</span> Manage Transactions
-  </div>
+  <div class="footer">🧾 See All Transactions</div>
 </div>

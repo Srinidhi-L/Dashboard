@@ -1,47 +1,57 @@
-.wallet-card {
-  background: radial-gradient(circle at top left, #1a0025 0%, #0a0a0a 70%);
-  border: 1px solid rgba(180, 0, 255, 0.3);
-  border-radius: 20px;
+.card {
+  background: #0b0b0d;
+  border-radius: 16px;
   padding: 1.5rem;
-  width: 280px;
-  box-shadow: 0 0 20px rgba(140, 0, 255, 0.25);
+  border: 1px solid rgba(183, 132, 255, 0.2);
+  box-shadow: 0 0 20px rgba(178, 122, 255, 0.1);
   color: #fff;
-  // text-align: left;
-  transition: all 0.3s ease;
-  height: 150px;
 
-  h4 {
-    font-size: 1.1rem;
+
+  .title {
+    font-size: 1.2rem;
     margin-bottom: 1.2rem;
-    color: #fff;
-  }
-
-  &:hover {
-    box-shadow: 0 0 30px rgba(200, 0, 255, 0.4);
-    border-color: rgba(255, 0, 255, 0.4);
-  }
-
-  .wallet-link {
     display: flex;
     align-items: center;
-    font-size: 0.95rem;
-    margin: 0.6rem 0;
-    cursor: pointer;
-    transition: color 0.3s ease;
+    gap: 0.4rem;
+  }
 
-    .arrow {
-      color: #a85ef7;
-      margin-right: 10px;
+  .transaction {
+    display: flex;
+    align-items: center;
+    background: #141416;
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+    margin-bottom: 0.8rem;
+
+    .icon {
       font-size: 1.2rem;
-      transition: transform 0.3s ease;
+      margin-right: 0.8rem;
     }
 
-    &:hover {
-      color: #c96af5;
-
-      .arrow {
-        transform: translateX(4px);
+    .info {
+      flex: 1;
+      .amount {
+        font-weight: 600;
+      }
+      .address {
+        color: #aaa;
+        font-size: 0.85rem;
       }
     }
+
+    .status {
+      font-size: 1.1rem;
+      &.success { color: #56ff94; }
+      &.pending { color: #ffce56; }
+      &.failed { color: #ff4d4d; }
+    }
+  }
+
+  .footer {
+    text-align: left;
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-top: 1rem;
+    cursor: pointer;
   }
 }

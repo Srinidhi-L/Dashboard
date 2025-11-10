@@ -7,12 +7,12 @@ import { FormsModule } from '@angular/forms';
   standalone: true,
   imports: [CommonModule],
   templateUrl: './transactions.component.html',
-  styleUrl: './transactions.component.scss'
+  styleUrl: './transactions.component.scss',
 })
 export class TransactionsComponent {
   transactions = [
-    { asset: 'AVAX', amount: 0.5, to: '0x1234_5687', status: 'success' },
-    { asset: 'USDC', amount: 1000, to: '0x1234_5687', status: 'pending' },
-    { asset: 'USDT', amount: 25, to: '0x1234_5687', status: 'failed' }
+    { amount: '0.5 AVAX', address: '0x1234_5687', status: 'success' },
+    { amount: '1000 USDC', address: '0x1234_5687', status: 'pending' },
+    { amount: '25 USDT', address: '0x1234_5687', status: 'failed' },
   ];
 }

@@ -7,7 +7,7 @@ import { AiPriceInsightsComponent } from '../ai-price-insights/ai-price-insights
 @Component({
   selector: 'app-dashboard',
   standalone: true,
-  imports: [GuardianComponent, TransactionsComponent,WalletComponent,AiPriceInsightsComponent],
+  imports: [GuardianComponent, TransactionsComponent,WalletComponent,AiPriceInsightsComponent, TransactionsComponent],
   templateUrl: './dashboard.component.html',
   styleUrl: './dashboard.component.scss'
 })

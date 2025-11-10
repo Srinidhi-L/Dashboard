@@ -3,8 +3,8 @@
     border: 1px solid rgba(180, 0, 255, 0.3);
     border-radius: 20px;
     padding: 16px 24px;
-    height:207px;
-    width: 380px;
+    height:163px;
+    width: 300px;
     box-shadow: 0 0 20px rgba(140, 0, 255, 0.25);
     color: #fff;
     // text-align: left;
@@ -55,4 +55,7 @@
   
   ul{
     list-style: none;
+  }
+  li{
+    margin-bottom: 10px;
   }

@@ -1,9 +1,67 @@
-.price-row {
+.card {
+  background: #0b0b0d;
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid rgba(183, 132, 255, 0.2);
+  box-shadow: 0 0 20px rgba(178, 122, 255, 0.1);
+  color: #fff;
+  height: 298px;
+
+  .title {
+    font-size: 1.2rem;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .price-item {
     display: flex;
     justify-content: space-between;
-    margin: 0.5rem 0;
+    align-items: center;
+    background: #141416;
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+    margin-bottom: 0.8rem;
+
+    .crypto {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+
+      .logo {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+      }
+
+      .name {
+        font-weight: 600;
+      }
+
+      .price {
+        font-size: 0.85rem;
+        color: #aaa;
+      }
+    }
+
+    .change {
+      font-weight: 600;
+      &.positive { color: #56ff94; }
+      &.negative { color: #ff4d4d; }
+    }
   }
-  
-  .up { color: #00ff99; }
-  .down { color: #ff5555; }
-  
+
+  .footer {
+    text-align: left;
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-top: 1rem;
+    cursor: pointer;
+  }
+}

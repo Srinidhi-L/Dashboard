@@ -10,8 +10,8 @@ import { Component } from '@angular/core';
 })
 export class AiPriceInsightsComponent {
   prices = [
-    { name: 'AVAX', value: '$42.15', change: '+5.2%' },
-    { name: 'BTC', value: '$65,420', change: '-2.1%' },
-    { name: 'ETH', value: '$3,240', change: '+3.8%' },
+    { name: 'AVAX', price: '$42.15', change: '+5.2%', positive: true },
+    { name: 'BTC', price: '$65,420', change: '-2.1%', positive: false },
+    { name: 'ETH', price: '$3,240', change: '+3.8%', positive: true },
   ];
 }
