@@ -1,0 +1,145 @@
+.dashboard-top {
+    background: #000;
+    color: #fff;
+    padding: 2rem 3rem;
+    font-family: 'Poppins', sans-serif;
+  
+    .welcome {
+      font-size: 1.4rem;
+      margin-bottom: 1.5rem;
+      .purple {
+        color: #b27aff;
+      }
+      .highlight {
+        background: #f0c93d;
+        color: #000;
+        font-weight: 600;
+        padding: 4px 10px;
+        border-radius: 6px;
+        margin-left: 6px;
+      }
+    }
+  
+    .top-container {
+      display: flex;
+      align-items: stretch;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+  
+    /* ==== Left Card ==== */
+    .id-card {
+      flex: 1;
+      background: linear-gradient(145deg, #1c1c1c, #0b0b0b);
+      border-radius: 20px;
+      padding: 1rem 1.5rem;   /* was 1.5rem 2rem */
+      min-width: 240px;       /* was 280px */
+      max-width: 300px;       /* optional: limit width */
+      color: #fff;
+      min-width: 280px;
+      box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+  
+      .card-header {
+        font-size: 0.8rem;
+        color: #aaa;
+      }
+      box-shadow:
+      0 0 15px rgba(168, 85, 247, 0.3),       /* soft purple glow */
+      0 0 30px rgba(168, 85, 247, 0.15) inset, /* subtle inner glow */
+      0 6px 10px rgba(0, 0, 0, 0.4);           /* base shadow */
+
+    transition: all 0.3s ease;
+
+    &:hover {
+      box-shadow:
+        0 0 25px rgba(168, 85, 247, 0.45),
+        0 0 40px rgba(168, 85, 247, 0.2) inset,
+        0 10px 20px rgba(0, 0, 0, 0.5);
+      transform: translateY(-3px);
+    }
+  
+      .card-body {
+       
+  
+        .w3id-label {
+          font-size: 0.9rem;
+          margin: 0.5rem 0;
+          color: #aaa;
+        }
+  
+        .id-number {
+          letter-spacing: 4px;
+          font-weight: 600;
+          font-size: 1.6rem;
+          margin: 0.8rem 0;
+        }
+  
+       
+      }
+  
+      .logo {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.85rem;
+        color: #ccc;
+        letter-spacing: 1px;
+      }
+    }
+  
+    /* ==== Right Wallet Info ==== */
+    .wallet-box {
+      flex: 1;
+      background: #0f0f0f;
+      border-radius: 20px;
+      padding: 1.2rem;
+      border: 1px solid rgba(194, 84, 255, 0.2);
+      box-shadow: 0 0 12px rgba(194, 84, 255, 0.15);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      min-width: 280px;
+  
+      .wallet-row {
+        background: #151515;
+        border-radius: 10px;
+        padding: 0.8rem 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+  
+        .icon {
+          font-size: 1.2rem;
+          margin-right: 8px;
+        }
+  
+        .value {
+          color: #f0c93d;
+          font-weight: 600;
+        }
+  
+        &:hover {
+          background: #1f1f1f;
+          box-shadow: 0 0 10px rgba(194, 84, 255, 0.2);
+        }
+      }
+    }
+  }
+
+  .main-panels {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; 
+    gap: 30px;
+    margin-top: 20px;
+  }
+  .main-panels > div {
+   
+    display: flex;
+    flex-direction: column;
+  }

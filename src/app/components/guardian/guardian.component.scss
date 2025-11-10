@@ -1,0 +1,52 @@
+.guardian-card {
+  
+    background: radial-gradient(circle at top left, #1a0025 0%, #0a0a0a 70%);
+    border: 1px solid rgba(180, 0, 255, 0.3);
+    border-radius: 20px;
+    width: 280px;
+    box-shadow: 0 0 20px rgba(140, 0, 255, 0.25);
+    color: #fff;
+    padding: 1rem 1.5rem;   /* was 1.5rem 2rem */
+    min-width: 240px;       /* was 280px */
+    max-width: 300px;       /* optional: limit width */
+    text-align: center;
+    transition: all 0.3s ease;
+  
+    h4 {
+        text-align: left;
+      font-size: 1.1rem;
+      margin-bottom: 1.2rem;
+      color: #fff;
+    }
+  
+    &:hover {
+      box-shadow: 0 0 30px rgba(200, 0, 255, 0.4);
+      border-color: rgba(255, 0, 255, 0.4);
+    }
+  
+    .btn-gradient {
+      display: block;
+      width: 100%;
+      padding: 0.75rem 1rem;
+      margin-bottom: 0.75rem;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #7b2ff7, #f107a3);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+  
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 0 15px rgba(241, 7, 163, 0.5);
+      }
+  
+      &:active {
+        transform: translateY(0);
+        box-shadow: 0 0 8px rgba(241, 7, 163, 0.4);
+      }
+    }
+  }
+  

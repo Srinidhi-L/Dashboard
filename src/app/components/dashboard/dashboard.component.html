@@ -1,0 +1,58 @@
+<div class="dashboard-top">
+    <h3 class="welcome">
+      Welcome back to <span class="purple">Versatile ID hub</span>,
+     
+    </h3>
+  
+    <div class="top-container">
+      <!-- Left: W3ID Card -->
+      <div class="id-card">
+        <div class="card-header">Secured by L4|Versatile ID</div>
+        <div class="card-body">
+          <p class="w3id-label">W3ID</p>
+          <h2 class="id-number">3673&nbsp;&nbsp;4154&nbsp;&nbsp;8578</h2>
+          
+        </div>
+        <div class="logo">
+            <p class="user-name">Isha Edlabadkar</p>
+            <p >VERSATILE.IO</p>
+        </div>
+       
+      </div>
+  
+      <!-- Right: Wallet Info Box -->
+      <div class="wallet-box">
+        <div class="wallet-row">
+          <div class="icon">💳</div>
+          <span>Connected Wallet</span>
+          <span class="value">0</span>
+        </div>
+  
+        <div class="wallet-row">
+          <div class="icon">🛡️</div>
+          <span>Active Guardian</span>
+          <span class="value">0/3</span>
+        </div>
+  
+        <div class="wallet-row">
+          <div class="icon">🔄</div>
+          <span>Pending Transactions</span>
+          <span class="value">2</span>
+        </div>
+      </div>
+    </div>
+      <div class="main-panels">
+        <app-guardian></app-guardian>
+        <app-wallet
+    [title]="walletCard.title"
+    [items]="walletCard.items">
+  </app-wallet>
+  <app-wallet
+    [title]="txCard.title"
+    [items]="txCard.items">
+  </app-wallet>
+       
+      </div>
+
+  </div>
+  

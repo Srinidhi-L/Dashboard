@@ -1,0 +1,12 @@
+<div class="neon-card">
+    <h4>AI Price Insights</h4>
+    <div *ngFor="let coin of prices" class="price-row">
+      <span>{{ coin.name }}</span>
+      <span>{{ coin.value }}</span>
+      <span [ngClass]="{ up: coin.change.startsWith('+'), down: coin.change.startsWith('-') }">
+        {{ coin.change }}
+      </span>
+    </div>
+    <button class="view-btn">View Full Analysis</button>
+  </div>
+  

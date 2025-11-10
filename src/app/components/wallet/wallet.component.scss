@@ -1,0 +1,58 @@
+.wallet-card {
+    background: radial-gradient(circle at top left, #1a0025 0%, #0a0a0a 70%);
+    border: 1px solid rgba(180, 0, 255, 0.3);
+    border-radius: 20px;
+    padding: 16px 24px;
+    height:207px;
+    width: 380px;
+    box-shadow: 0 0 20px rgba(140, 0, 255, 0.25);
+    color: #fff;
+    // text-align: left;
+    transition: all 0.3s ease;
+  
+    h4 {
+      font-size: 1.1rem;
+      margin-bottom: 1.2rem;
+      color: #fff;
+    }
+  
+    box-shadow:
+    0 0 15px rgba(168, 85, 247, 0.3),       /* soft purple glow */
+    0 0 30px rgba(168, 85, 247, 0.15) inset, /* subtle inner glow */
+    0 6px 10px rgba(0, 0, 0, 0.4);           /* base shadow */
+
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow:
+      0 0 25px rgba(168, 85, 247, 0.45),
+      0 0 40px rgba(168, 85, 247, 0.2) inset,
+      0 10px 20px rgba(0, 0, 0, 0.5);
+    transform: translateY(-3px);
+  }
+    .wallet-link {
+      display: flex;
+      align-items: center;
+      font-size: 0.95rem;
+      margin: 0.6rem 0;
+      cursor: pointer;
+      transition: color 0.3s ease;
+  
+      .arrow {
+        color: #a85ef7;
+        margin-right: 10px;
+        font-size: 1.2rem;
+        transition: transform 0.3s ease;
+      }
+  
+   
+  
+        .arrow {
+          transform: translateX(4px);
+        }
+      }
+    }
+  
+  ul{
+    list-style: none;
+  }
